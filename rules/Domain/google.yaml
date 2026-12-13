@@ -849,7 +849,11 @@ payload:
   - admob-cn.com
   - adservice.google.com
   - ai.google.dev
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
   - alt1-mtalk.google.com
   - alt2-mtalk.google.com
@@ -863,6 +867,7 @@ payload:
   - android.googlesource.com
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - app-analytics-services.com
   - app-measurement-cn.com
   - app-measurement.com
@@ -1074,6 +1079,7 @@ payload:
   - update.crashlytics.com
   - update.googleapis.com
   - wear.googleapis.com
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - www-google-analytics.l.google.com
   - www-googletagmanager.l.google.com
