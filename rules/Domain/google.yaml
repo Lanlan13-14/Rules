@@ -179,6 +179,7 @@ payload:
   - +.doubleclick-cn.net
   - +.doubleclick.cn
   - +.doubleclick.com
+  - +.doubleclick.ne.jp
   - +.doubleclick.net
   - +.episodic.com
   - +.fastlane.ci
@@ -199,6 +200,7 @@ payload:
   - +.froogle.com
   - +.fuchsia.dev
   - +.g-tun.com
+  - +.g.ai
   - +.g.cn
   - +.g.co
   - +.g.dev
@@ -678,6 +680,7 @@ payload:
   - +.xplr.co
   - +.youtu.be
   - +.youtube
+  - +.youtube-3rd-party.com
   - +.youtube-nocookie.com
   - +.youtube.ae
   - +.youtube.al
