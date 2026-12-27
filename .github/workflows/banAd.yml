@@ -38,7 +38,7 @@ jobs:
         curl -sL "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ads-all.list" -o rules/Domain/category-ads-all.list  
 
         # 下载 pcdn.json 并提取 domain / domain_suffix
-        curl -sL "https://raw.githubusercontent.com/DDCHlsq/sing-ruleset/refs/heads/master/pcdn.json" -o pcdn.json
+        curl -fsSL "https://raw.githubusercontent.com/DDCHlsq/sing-ruleset/refs/heads/master/rules/pcdn.json" -o pcdn.json
 
         # 下载自定义规则 pcdn.list
         curl -sL "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/pcdn.list" -o pcdn.list
